@@ -18,8 +18,13 @@
       },
       "predictiveBackGestureEnabled": false
     },
+    "experiments": {
+      "baseUrl": "/SurfTracker"
+    },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static"
+    },
   }
 }
